@@ -4,3 +4,4 @@ mlflow
 pandas
 scikit-learn
 requests
+prometheus-fastapi-instrumentator

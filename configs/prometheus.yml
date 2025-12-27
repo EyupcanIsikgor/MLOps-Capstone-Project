@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 5s # Her 5 saniyede bir veri çek
+
+scrape_configs:
+  - job_name: 'fastapi_service'
+    metrics_path: '/metrics'
+    static_configs:
+      - targets: ['api-service:8000'] # Docker ağındaki API ismimiz
